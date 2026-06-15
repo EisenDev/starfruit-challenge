@@ -1,0 +1,18 @@
+:root {
+  --color-bg: #F7F3EE;
+
+  --color-green: #2F6A52;
+  --color-green-light: #6C8C7A;
+
+  --color-orange: #D8923A;
+
+  --color-text: #1C1C1C;
+  --color-muted: #666666;
+
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+
+  --shadow-luxury: 0 10px 40px rgba(0, 0, 0, 0.08);
+
+  --max-width: 1440px;
+}
